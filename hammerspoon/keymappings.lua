@@ -51,7 +51,7 @@ for key, bundleID in pairs({
     ["z"] = apps.zed,
     ["e"] = apps.finder,
     ["r"] = apps.bruno,
-    ["t"] = apps.filezilla,
+    ["t"] = apps.superset,
     ["y"] = apps.harvest,
     -- u → free
     -- i → free
@@ -76,7 +76,7 @@ for key, bundleID in pairs({
     ["c"] = apps.claude,
     ["v"] = apps.vscode,
     ["b"] = apps.sequelace,
-    -- n → free
+    ["n"] = apps.filezilla,
 }) do
     hs.hotkey.bind({'cmd', 'alt', 'ctrl'}, key, function()
         launchOrSwitch(bundleID)

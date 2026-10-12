@@ -34,6 +34,7 @@ return {
     slack     = 'com.tinyspeck.slackmacgap',
     spotify   = 'com.spotify.client',
     sublime   = 'com.sublimetext.4',
+    superset  = 'com.superset.desktop',
     vivaldi   = 'com.vivaldi.Vivaldi',
     vscode    = 'com.microsoft.VSCode',
     zed       = 'dev.zed.Zed',
