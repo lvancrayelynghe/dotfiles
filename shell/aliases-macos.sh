@@ -124,8 +124,17 @@ screenid() {
     cat "$out"
 }
 
-# Ignore macos files
-alias zip='zip -x *.DS_Store -x *__MACOSX* -x *.AppleDouble*'
+# zip without the macOS droppings. A function rather than an alias: zip's -x
+# swallows every following word as an exclusion pattern until the next option,
+# so a leading -x ate the archive name of any `zip archive.zip file`; appended
+# last it is harmless. Quoted patterns, zip expands them itself (its `*`
+# crosses `/`), and unquoted they hit "no matches found" in any directory
+# without a .DS_Store.
+# Ignore macOS files
+zip() {
+    [ $# -gt 0 ] || { command zip; return; }
+    command zip "$@" -x '*.DS_Store' '*__MACOSX*' '*.AppleDouble*'
+}
 
 # Cleanup .DS_Store droppings
 alias rmds="find . -type f -name '*.DS_Store' -ls -delete"
