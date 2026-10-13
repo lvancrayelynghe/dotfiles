@@ -199,7 +199,8 @@ local function apphouse(overrides)
     local house = {}
     for _, key in ipairs({'vivaldi', 'vscode', 'slack', 'clickup', 'sublime',
                           'discord', 'ghostty', 'spotify', 'calendar', 'finder',
-                          'claude', 'harvest', 'orbstack', 'messages'}) do
+                          'claude', 'harvest', 'orbstack', 'messages', 'zed',
+                          'superset'}) do
         local id = apps[key]
         house[id] = App(id, {Window(key, BUILTIN)})
     end
@@ -241,8 +242,8 @@ check('an offset unit rect too', asked(apps.messages), '1:0.6x0.6')
 check('a minimized row is not placed', asked(apps.calendar), nil)
 check('and is minimized', joined(calls.minimized), 'calendar')
 check('fullscreen rows are put in fullscreen', joined(calls.fullscreen),
-      'claude,clickup,discord,ghostty,orbstack,slack,sublime,vivaldi,vscode')
-check('nothing else is', #calls.fullscreen, 9)
+      'claude,clickup,discord,ghostty,orbstack,slack,sublime,superset,vivaldi,vscode,zed')
+check('nothing else is', #calls.fullscreen, 11)
 
 
 -- The triple setup -----------------------------------------------------------
@@ -252,7 +253,9 @@ itemNamed(items, 'Set Triple Screen Layout').fn()
 
 check('the horizontal screen gets Vivaldi left', asked(apps.vivaldi), '2:0.5x1')
 check('and Code right', asked(apps.vscode), '2:0.5x1')
+check('with Zed alongside it', asked(apps.zed), '2:0.5x1')
 check('the vertical screen gets Ghostty on top', asked(apps.ghostty), '3:1x0.5')
+check('with Superset alongside it', asked(apps.superset), '3:1x0.5')
 check('and Calendar below', asked(apps.calendar), '3:1x0.5')
 check('nothing is minimized in triple', #calls.minimized, 0)
 
@@ -308,7 +311,7 @@ check('a second window in fullscreen on a laptop row is freed too',
       joined(calls.unfullscreen), 'sublime-second')
 check('but only the main window is put back in fullscreen',
       joined(calls.fullscreen),
-      'calendar,claude,clickup,discord,ghostty,orbstack,slack,sublime-main')
+      'calendar,claude,clickup,discord,ghostty,orbstack,slack,sublime-main,superset')
 
 
 -- Windows are named to hs.layout, never left to it -----------------------------

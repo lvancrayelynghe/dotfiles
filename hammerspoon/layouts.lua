@@ -64,8 +64,10 @@ local setups = {
     single = {
         {apps.vivaldi, 'laptop', 'fullscreen'},
         {apps.vscode, 'laptop', 'fullscreen'},
+        {apps.zed, 'laptop', 'fullscreen'},
 
         {apps.ghostty, 'laptop', 'fullscreen'},
+        {apps.superset, 'laptop', 'fullscreen'},
         {apps.calendar, 'laptop', 'minimized'},
         {apps.orbstack, 'laptop', 'fullscreen'},
 
@@ -80,8 +82,10 @@ local setups = {
     dual = {
         {apps.vivaldi, 'horizontal', hs.layout.left50},
         {apps.vscode, 'horizontal', hs.layout.right50},
+        {apps.zed, 'horizontal', hs.layout.right50},
 
         {apps.ghostty, 'laptop', 'fullscreen'},
+        {apps.superset, 'laptop', 'fullscreen'},
         {apps.calendar, 'laptop', 'fullscreen'},
         {apps.orbstack, 'laptop', 'fullscreen'},
 
@@ -96,8 +100,10 @@ local setups = {
     triple = {
         {apps.vivaldi, 'horizontal', hs.layout.left50},
         {apps.vscode, 'horizontal', hs.layout.right50},
+        {apps.zed, 'horizontal', hs.layout.right50},
 
         {apps.ghostty, 'vertical', unit.top50},
+        {apps.superset, 'vertical', unit.top50},
         {apps.calendar, 'vertical', unit.bottom50},
         {apps.orbstack, 'vertical', unit.bottom50},
 
