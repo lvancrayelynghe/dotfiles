@@ -30,6 +30,7 @@ return {
     music     = 'com.apple.Music',
     notes     = 'com.apple.Notes',
     orbstack  = 'dev.kdrag0n.MacVirt',
+    reminders = 'com.apple.reminders',
     sequelace = 'com.sequel-ace.sequel-ace',
     slack     = 'com.tinyspeck.slackmacgap',
     spotify   = 'com.spotify.client',

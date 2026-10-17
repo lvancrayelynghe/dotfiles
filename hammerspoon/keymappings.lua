@@ -54,8 +54,8 @@ for key, bundleID in pairs({
     ["t"] = apps.superset,
     ["y"] = apps.harvest,
     -- u → free
-    -- i → free
-    -- o → todo.md
+    -- i → todo.md
+    ["o"] = apps.orbstack,
     ["p"] = apps.notes,
 
     -- second row
@@ -71,7 +71,7 @@ for key, bundleID in pairs({
     -- m → floating term
 
     -- third row
-    -- w → free
+    ["w"] = apps.reminders,
     ["x"] = apps.clickup,
     ["c"] = apps.claude,
     ["v"] = apps.vscode,
@@ -102,7 +102,7 @@ hs.hotkey.bind({'cmd', 'alt', 'ctrl', 'shift'}, "q", function()
   win:application():kill()
 end)
 
-hs.hotkey.bind({'cmd', 'alt', 'ctrl'}, "o", function() hs.execute("/opt/homebrew/bin/subl ~/Library/Mobile\\ Documents/com~apple~CloudDocs/todo.md") end)
+hs.hotkey.bind({'cmd', 'alt', 'ctrl'}, "i", function() hs.execute("/opt/homebrew/bin/subl ~/Library/Mobile\\ Documents/com~apple~CloudDocs/todo.md") end)
 
 hs.hotkey.bind({'cmd', 'alt', 'ctrl'}, "h", function() hs.grid.resizeWindowShorter(hs.window.focusedWindow()) end)
 hs.hotkey.bind({'cmd', 'alt', 'ctrl'}, "j", function() hs.grid.resizeWindowThinner(hs.window.focusedWindow()) end)
