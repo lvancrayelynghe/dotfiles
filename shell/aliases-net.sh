@@ -42,10 +42,20 @@ alias tunnel-list='ps aux | grep "ssh -f -N" | grep -v "grep"' ## List tunnels
 # nothing. Falls back to the files for a server whose keys sit on disk with no
 # agent running, and prints instead of copying where there is no clipboard --
 # which is the usual case over ssh.
+# The agent is the one ssh itself would use: ssh-add only reads SSH_AUTH_SOCK,
+# while 1Password is wired through IdentityAgent in ssh/config.d, which ssh-add
+# ignores. Asking the default agent alone found it empty and fell through to
+# whatever stray *.pub sat in ~/.ssh (a gh codespaces key, once).
 # Copy the SSH public key(s) to the clipboard
 pubkey() {
-    local keys count
-    keys=$(ssh-add -L 2>/dev/null) || keys=''
+    local keys count agent
+    # ssh -G prints the resolved config without connecting; a reserved .invalid
+    # name matches no Host block but the Host * defaults.
+    agent=$(ssh -G pubkey.invalid 2>/dev/null | sed -n 's/^identityagent //p')
+    case $agent in
+        '' | none | SSH_AUTH_SOCK | '$SSH_AUTH_SOCK') agent=${SSH_AUTH_SOCK-} ;;
+    esac
+    keys=$(SSH_AUTH_SOCK=$agent ssh-add -L 2>/dev/null) || keys=''
 
     if [ -z "$keys" ]; then
         # find, not a glob: an unmatched "$HOME"/.ssh/*.pub aborts the function
