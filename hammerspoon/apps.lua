@@ -17,7 +17,6 @@
 --   bundleid                      -- the frontmost application
 --   bundleid -l                   -- every visible application
 return {
-    bruno     = 'com.usebruno.app',
     calendar  = 'com.apple.iCal',
     claude    = 'com.anthropic.claudefordesktop',
     clickup   = 'com.clickup.desktop-app',
