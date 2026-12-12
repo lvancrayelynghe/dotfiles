@@ -242,8 +242,8 @@ check('an offset unit rect too', asked(apps.messages), '1:0.6x0.6')
 check('a minimized row is not placed', asked(apps.calendar), nil)
 check('and is minimized', joined(calls.minimized), 'calendar')
 check('fullscreen rows are put in fullscreen', joined(calls.fullscreen),
-      'claude,clickup,discord,ghostty,orbstack,slack,sublime,vivaldi,vscode,zed')
-check('nothing else is', #calls.fullscreen, 10)
+      'claude,clickup,discord,ghostty,orbstack,orca,slack,sublime,vivaldi,vscode,zed')
+check('nothing else is', #calls.fullscreen, 11)
 
 
 -- The triple setup -----------------------------------------------------------
@@ -310,7 +310,7 @@ check('a second window in fullscreen on a laptop row is freed too',
       joined(calls.unfullscreen), 'sublime-second')
 check('but only the main window is put back in fullscreen',
       joined(calls.fullscreen),
-      'calendar,claude,clickup,discord,ghostty,orbstack,slack,sublime-main')
+      'calendar,claude,clickup,discord,ghostty,orbstack,orca,slack,sublime-main')
 
 
 -- Windows are named to hs.layout, never left to it -----------------------------
