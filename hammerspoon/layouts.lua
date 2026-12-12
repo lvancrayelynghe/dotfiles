@@ -67,7 +67,6 @@ local setups = {
         {apps.zed, 'laptop', 'fullscreen'},
 
         {apps.ghostty, 'laptop', 'fullscreen'},
-        {apps.superset, 'laptop', 'fullscreen'},
         {apps.calendar, 'laptop', 'minimized'},
         {apps.orbstack, 'laptop', 'fullscreen'},
 
@@ -85,7 +84,6 @@ local setups = {
         {apps.zed, 'horizontal', hs.layout.right50},
 
         {apps.ghostty, 'laptop', 'fullscreen'},
-        {apps.superset, 'laptop', 'fullscreen'},
         {apps.calendar, 'laptop', 'fullscreen'},
         {apps.orbstack, 'laptop', 'fullscreen'},
 
@@ -103,7 +101,6 @@ local setups = {
         {apps.zed, 'horizontal', hs.layout.right50},
 
         {apps.ghostty, 'vertical', unit.top50},
-        {apps.superset, 'vertical', unit.top50},
         {apps.calendar, 'vertical', unit.bottom50},
         {apps.orbstack, 'vertical', unit.bottom50},
 
