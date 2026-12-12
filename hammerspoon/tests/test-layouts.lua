@@ -199,7 +199,8 @@ local function apphouse(overrides)
     local house = {}
     for _, key in ipairs({'vivaldi', 'vscode', 'slack', 'clickup', 'sublime',
                           'discord', 'ghostty', 'spotify', 'calendar', 'finder',
-                          'claude', 'harvest', 'orbstack', 'messages', 'zed'}) do
+                          'claude', 'harvest', 'orbstack', 'messages', 'zed',
+                          'orca'}) do
         local id = apps[key]
         house[id] = App(id, {Window(key, BUILTIN)})
     end

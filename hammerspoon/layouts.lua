@@ -133,10 +133,10 @@ local appsToLaunch = {
     apps.spotify,
     apps.finder,
     apps.sublime,
-    apps.clickup,
-    apps.vscode,
+    apps.zed,
     apps.ghostty,
-    apps.claude,
+    apps.orbstack,
+    apps.orca,
 }
 
 -- Every window of an application, which takes two calls: allWindows() does not

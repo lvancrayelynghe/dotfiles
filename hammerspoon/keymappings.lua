@@ -50,8 +50,8 @@ for key, bundleID in pairs({
     ["a"] = apps.slack,
     ["z"] = apps.zed,
     ["e"] = apps.finder,
-    ["r"] = apps.bruno,
-    ["t"] = apps.superset,
+    ["r"] = apps.reminders,
+    ["t"] = apps.orca,
     ["y"] = apps.harvest,
     -- u → free
     -- i → todo.md
@@ -71,7 +71,7 @@ for key, bundleID in pairs({
     -- m → floating term
 
     -- third row
-    ["w"] = apps.reminders,
+    -- w → free
     ["x"] = apps.clickup,
     ["c"] = apps.claude,
     ["v"] = apps.vscode,
