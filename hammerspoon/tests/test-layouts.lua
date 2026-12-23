@@ -246,6 +246,15 @@ check('fullscreen rows are put in fullscreen', joined(calls.fullscreen),
 check('nothing else is', #calls.fullscreen, 11)
 
 
+-- The dual setup -------------------------------------------------------------
+
+items = load({BUILTIN, LANDSCAPE}, apphouse())
+itemNamed(items, 'Set Dual Screen Layout').fn()
+check('dual puts Orca across the horizontal screen', asked(apps.orca), '2:1x1')
+check('and not in fullscreen',
+      joined(calls.fullscreen):find('orca', 1, true), nil)
+
+
 -- The triple setup -----------------------------------------------------------
 
 items = load({BUILTIN, LANDSCAPE, PORTRAIT}, apphouse())
@@ -254,6 +263,9 @@ itemNamed(items, 'Set Triple Screen Layout').fn()
 check('the horizontal screen gets Vivaldi left', asked(apps.vivaldi), '2:0.5x1')
 check('and Code right', asked(apps.vscode), '2:0.5x1')
 check('with Zed alongside it', asked(apps.zed), '2:0.5x1')
+check('and Orca across the whole of it', asked(apps.orca), '2:1x1')
+check('without going fullscreen',
+      joined(calls.fullscreen):find('orca', 1, true), nil)
 check('the vertical screen gets Ghostty on top', asked(apps.ghostty), '3:1x0.5')
 check('and Calendar below', asked(apps.calendar), '3:1x0.5')
 check('nothing is minimized in triple', #calls.minimized, 0)
@@ -310,7 +322,7 @@ check('a second window in fullscreen on a laptop row is freed too',
       joined(calls.unfullscreen), 'sublime-second')
 check('but only the main window is put back in fullscreen',
       joined(calls.fullscreen),
-      'calendar,claude,clickup,discord,ghostty,orbstack,orca,slack,sublime-main')
+      'calendar,claude,clickup,discord,ghostty,orbstack,slack,sublime-main')
 
 
 -- Windows are named to hs.layout, never left to it -----------------------------

@@ -83,6 +83,7 @@ local setups = {
         {apps.vivaldi, 'horizontal', hs.layout.left50},
         {apps.vscode, 'horizontal', hs.layout.right50},
         {apps.zed, 'horizontal', hs.layout.right50},
+        {apps.orca, 'horizontal', hs.layout.maximized},
 
         {apps.ghostty, 'laptop', 'fullscreen'},
         {apps.calendar, 'laptop', 'fullscreen'},
@@ -93,7 +94,6 @@ local setups = {
         {apps.sublime, 'laptop', 'fullscreen'},
         {apps.discord, 'laptop', 'fullscreen'},
         {apps.claude, 'laptop', 'fullscreen'},
-        {apps.orca, 'laptop', 'fullscreen'},
         {apps.spotify, 'laptop', unit.spotify},
         {apps.messages, 'laptop', unit.messages},
     },
@@ -101,6 +101,7 @@ local setups = {
         {apps.vivaldi, 'horizontal', hs.layout.left50},
         {apps.vscode, 'horizontal', hs.layout.right50},
         {apps.zed, 'horizontal', hs.layout.right50},
+        {apps.orca, 'horizontal', hs.layout.maximized},
 
         {apps.ghostty, 'vertical', unit.top50},
         {apps.calendar, 'vertical', unit.bottom50},
@@ -111,7 +112,6 @@ local setups = {
         {apps.sublime, 'laptop', 'fullscreen'},
         {apps.discord, 'laptop', 'fullscreen'},
         {apps.claude, 'laptop', 'fullscreen'},
-        {apps.orca, 'laptop', 'fullscreen'},
         {apps.spotify, 'laptop', unit.spotify},
         {apps.messages, 'laptop', unit.messages},
     },
