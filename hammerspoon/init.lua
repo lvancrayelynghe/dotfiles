@@ -14,6 +14,7 @@ switcher  = require('lib/switcher')
 require('caffeinate')
 require('keymappings')
 require('layouts')
+require('secureinput')
 
 -- Set a screen grid size
 hs.grid.setGrid('12x12')

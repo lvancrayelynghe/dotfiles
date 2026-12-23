@@ -13,7 +13,8 @@ in review, and three of the bugs behind these notes shipped once already.
   live config at once**, and
   a syntax error takes that config down until the next save. Hence `luac -p`
   right after writing, and drafting anything substantial elsewhere first.
-- `init.lua` requires `lib/switcher`, `caffeinate`, `keymappings`, `layouts`.
+- `init.lua` requires `lib/switcher`, `caffeinate`, `keymappings`, `layouts`,
+  `secureinput`.
 - `lib/switcher.lua` is vendored (PorcoSpoon / dmg) and keeps its **3-space
   indentation**; the other files are on 4 like the rest of the repo.
 - A watcher or an eventtap must stay reachable from a live value or it is
@@ -174,6 +175,17 @@ in review, and three of the bugs behind these notes shipped once already.
 - The watch loop is a self-rescheduling `doAfter` that sleeps exactly as long as
   it takes to reach the threshold, not a 1 Hz poll: one wake-up per `DIM_AFTER`
   of continuous use, not one per second.
+
+## Secure input, or why hyper goes quiet
+
+- Under macOS secure input **no event tap sees the keyboard**, Hyperkey's
+  included, so caps lock stops being hyper while Hammerspoon and Hyperkey are
+  both fine: restarting either changes nothing. `secureinput.lua` shows 🔒 and
+  the holder's name once it has lasted a few seconds. Caught live: Vivaldi still
+  holding it eight minutes on, from the background; a click in its address bar
+  released it. By hand: `ioreg -l -w 0 | grep SecureInput`.
+- The pid macOS publishes is that of the **responsible** application: a helper
+  started from a terminal is reported as that terminal.
 
 ## Reaching the config, and reading its state
 
