@@ -42,6 +42,15 @@ system_packages.managers = ["brew"]
 "brew:fswatch" = "latest"
 "brew:mole" = "latest"
 "brew:mas" = "latest"
+"brew:ffmpeg" = "latest"
+"brew:git-filter-repo" = "latest"
+"brew:lftp" = "latest"
+"brew:ncdu" = "latest"
+"brew:nmap" = "latest"
+"brew:p7zip" = "latest"
+"brew:rsync" = "latest"
+"brew:smartmontools" = "latest"
+"brew:watch" = "latest"
 
 [dotfiles]
 # A whole-directory symlink on purpose (default mode, not symlink-each): Hammerspoon
