@@ -49,6 +49,7 @@ system_packages.managers = ["brew-cask", "mas"]
 "brew-cask:ollama-app" = "latest"
 "brew-cask:cyberduck" = "latest"
 "brew-cask:portfolioperformance" = "latest"
+"brew-cask:codexbar" = "latest"
 
 # Mac App Store: account login remains a manual prerequisite.
 "mas:803453959" = "latest" # Slack
