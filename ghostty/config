@@ -5,6 +5,11 @@
 theme = Gruvbox Material Dark
 font-family = Fira Code
 
+macos-icon = custom-style
+macos-icon-frame = plastic
+macos-icon-ghost-color = #ffffff
+macos-icon-screen-color = #0e0e10,#2c2c2e
+
 copy-on-select = clipboard
 
 unfocused-split-opacity = 0.5
