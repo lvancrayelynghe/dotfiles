@@ -154,6 +154,9 @@ set showmode
 nmap <F4> :Explore<CR>
 set showmode
 
+" Redraw after re-reading the terminal size (Vim can miss a resize over SSH)
+nnoremap <silent> <C-l> :mode<CR>:redraw!<CR>
+
 " Tabs
 nnoremap th  :tabprev<CR>
 nnoremap tj  :tabfirst<CR>
