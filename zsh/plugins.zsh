@@ -46,5 +46,7 @@ fi
 if [[ -d "$ZSH_PLUGINS_PATH/pure/symlinks" ]]; then
     fpath=("$ZSH_PLUGINS_PATH/pure/symlinks" $fpath)
     autoload -U promptinit; promptinit
+    # Orca: no automatic git fetch from Pure (it triggers "Unknown application" SSH prompts in 1Password)
+    [[ $TERM_PROGRAM == Orca ]] && PURE_GIT_PULL=0
     prompt pure
 fi
