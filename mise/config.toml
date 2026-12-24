@@ -19,6 +19,8 @@ gh = "latest"
 glab = "latest"
 jq = "latest"
 lnav = "latest"
+# Browsers are a separate, manual download: `playwright install`.
+playwright = { version = "latest", os = ["macos"] }
 rclone = "latest"
 ripgrep = "latest"
 sd = "latest"
