@@ -54,4 +54,3 @@ system_packages.managers = ["brew-cask", "mas"]
 # Mac App Store: account login remains a manual prerequisite.
 "mas:803453959" = "latest" # Slack
 "mas:425424353" = "latest" # The Unarchiver
-"mas:1291898086" = "latest" # Toggl Track
