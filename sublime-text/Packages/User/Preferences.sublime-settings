@@ -54,7 +54,6 @@
 	"highlight_line": true,
 	"ignored_packages":
 	[
-		"Package Control",
 		"Vintage",
 	],
 	"index_files": false,
